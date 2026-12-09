@@ -4,8 +4,8 @@
     "aws_region": "",
     "aws_secret_name": "",
     "aws_bls_secret_name": "",
-    "private_key": "a5ae825a4d0f6e7ddea8823b76fba0357b9c31d6a9965bc9df00300bd3445bad",
-    "bls_private_key": "0a7eeb1a6e3adc35877bde310ba2eeba89f7fafd193dbfcbf5cf5369645c64dc",
+    "private_key": "",
+    "bls_private_key": "",
     "rpc_addrs": [
       "https://gnfd-dev.qa.bnbchain.world:443/"
     ],
